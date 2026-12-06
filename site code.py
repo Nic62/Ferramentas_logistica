@@ -81,40 +81,64 @@ st.markdown("""
     background-color: #F4F6FA;
 }
 
+/* Título principal */
 .titulo {
-    color: #201B50;
-    font-size: 32px;
-    font-weight: 800;
+    color: #111111 !important;
+    font-size: 44px !important;
+    font-weight: 900 !important;
     text-align: center;
     margin-bottom: 0;
 }
 
+/* Subtítulo */
 .subtitulo {
-    color: #62C49A;
-    font-size: 25px;
-    font-weight: 800;
+    color: #111111 !important;
+    font-size: 34px !important;
+    font-weight: 900 !important;
     text-align: center;
     margin-top: 0;
 }
 
+/* Descrição do cabeçalho */
 .descricao {
-    color: #64748b;
+    color: #222222 !important;
+    font-size: 17px !important;
+    font-weight: 600 !important;
     text-align: center;
     margin-bottom: 25px;
 }
 
-div[data-testid="stVerticalBlockBorderWrapper"] {
-    background: white;
-    border-radius: 14px;
-    border: 1px solid #E2E8F0;
+/* Títulos dos cartões */
+div[data-testid="stVerticalBlockBorderWrapper"] h2,
+div[data-testid="stVerticalBlockBorderWrapper"] h3 {
+    color: #111111 !important;
+    font-weight: 800 !important;
 }
 
+/* Textos dos cartões */
+div[data-testid="stVerticalBlockBorderWrapper"] p {
+    color: #222222 !important;
+    font-size: 15px !important;
+}
+
+/* Categorias */
+div[data-testid="stCaptionContainer"] {
+    color: #333333 !important;
+}
+
+/* Caixas */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #FFFFFF;
+    border-radius: 14px;
+    border: 1px solid #D1D5DB;
+}
+
+/* Botões */
 div.stLinkButton > a {
     background-color: #201B50;
-    color: white;
-    border: none;
+    color: #FFFFFF !important;
     border-radius: 8px;
-    font-weight: bold;
+    font-weight: 700;
 }
 
 </style>
