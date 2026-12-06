@@ -84,7 +84,7 @@ div[data-testid="stCaptionContainer"] {
 col1, col2, col3 = st.columns([1, 2, 1])
 
 with col2:
-    st.image("logo.png", width=380)
+    st.image("logo.png", width=260)
 
 
 # CABEÇALHO
