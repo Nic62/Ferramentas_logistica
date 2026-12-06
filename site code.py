@@ -14,7 +14,7 @@ col_esquerda, col_centro, col_direita = st.columns([1, 2, 1])
 with col_centro:
 
     st.image(
-        "logo_logistica.webp",
+        "logo.png",
         width=260
     )
 
