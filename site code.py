@@ -4,7 +4,7 @@ import unicodedata
 
 st.set_page_config(
     page_title="Central de Ferramentas Logística",
-    page_icon="🚛",
+    page_icon="logo.png",
     layout="wide"
 )
 
