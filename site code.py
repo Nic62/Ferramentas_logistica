@@ -13,10 +13,7 @@ col_esquerda, col_centro, col_direita = st.columns([1, 2, 1])
 
 with col_centro:
 
-    st.image(
-        "logo.png",
-        width=260
-    )
+    #st.image( "logo.png",width=260)
 
     st.markdown("""
         <h1 style="
