@@ -4,7 +4,7 @@ import streamlit as st
 
 # ==========================================
 # CONFIGURAÇÕES
-# ==========================================
+# ==========================================M
 
 
 
@@ -135,107 +135,26 @@ st.divider()
 # ==========================================
 
 ferramentas = [
-
-    {
-        "nome": "Central poka yoke",
-        "categoria": "Poka Yoke",
-        "url": "http://cf3.caoamontadora.com.br:8500/cf/auth/poka-yoke/app/index.cfm"
-    },
-    {
-        "nome": "Solicitação Peças",
-        "categoria": "Logística",
-        "url": "http://172.16.33.177:8501/cf/auth/home/login/chamada_ativa/solicitacao1/index.cfm"
-    },
-    {
-        "nome": "BI logistica",
-        "categoria": "Indicadores e BI",
-        "url": "https://app.powerbi.com/view?r=eyJrIjoiYjJkMDhmZWItZWM0NC00MTMzLTkwZjAtNjdiMGNlMjRhOWU3IiwidCI6IjE2OTE1YmY1LTg2YmUtNDM1YS04NDhmLWNlMDJjNjA4NzliMyJ9"
-    },
-    {
-        "nome": "Usuário poka yoke",
-        "categoria": "Poka Yoke",
-        "url": "http://172.16.33.177:8500/cf/auth/poka-yoke-180/index.cfm"
-    },
-    {
-        "nome": "Poka yoke 01/11",
-        "categoria": "Poka Yoke",
-        "url": "http://172.16.33.177:8500/cf/auth/poka-yoke/app/index.cfm"
-    },
-    {
-        "nome": "Etiquetas sub",
-        "categoria": "Etiquetas",
-        "url": "http://cf3.caoamontadora.com.br:8501/cf/auth/home/login/70_cold3/"
-    },
-    {
-        "nome": "Banco de dados",
-        "categoria": "Sistemas",
-        "url": "http://cf3.caoamontadora.com.br:8500/cf/auth/home/login/101/index.cfm"
-    },
-    {
-        "nome": "Chamados",
-        "categoria": "Sistemas",
-        "url": "https://start.caoatec.com.br/sp?id=index"
-    },
-    {
-        "nome": "Caoa Parts",
-        "categoria": "Sistemas",
-        "url": "https://apps.powerapps.com/play/e/default-16915bf5-86be-435a-848f-ce02c60879b3/a/31215daf-6886-4a8c-a982-452eee6eb654?tenantId=16915bf5-86be-435a-848f-ce02c60879b3&hint=a4d1ce1e-b5c6-4613-8171-b1b5f0f11b1b&sourcetime=1778683915668&source=portal#16915bf5-86be-435a-848f-ce02c60879b3&hint=8eced03f-609d-4aa1-bd67-b5f23a2455a3&sourcetime=1699281894138"
-    },
-    {
-        "nome": "PBS",
-        "categoria": "Monitoramento",
-        "url": "http://cf3.caoamontadora.com.br:8500/cf/monitor/PBS/index.cfm?modo=hist"
-    },
-    {
-        "nome": "Veículo por estação",
-        "categoria": "Monitoramento",
-        "url": "http://cf3.caoamontadora.com.br:8500/cf/monitor/PBS/pbs_estacao.cfm"
-    },
-    {
-        "nome": "Etiquetas Small",
-        "categoria": "Etiquetas",
-        "url": "http://cf3.caoamontadora.com.br:8500/cf/auth/home/login/etiqSmall/index.cfm"
-    },
-    {
-        "nome": "PAINEL POKA YOKE",
-        "categoria": "Poka Yoke",
-        "url": "http://cf3.caoamontadora.com.br:8500/cf/auth/poka-yoke-180/login.cfm"
-    },
-    {
-        "nome": "MONITOR WHO1",
-        "categoria": "Monitoramento",
-        "url": "http://cf3.caoamontadora.com.br:8500/cf/auth/poka-yoke/validar.cfm"
-    },
-    {
-        "nome": "TRANSFERENCIA WHO1",
-        "categoria": "Transferências",
-        "url": "http://172.16.33.177:8501/cf/auth/poka-yoke/app/index.cfm"
-    },
-    {
-        "nome": "TRANSFERENCIA WH180",
-        "categoria": "Transferências",
-        "url": "http://172.16.33.177:8500/cf/auth/poka-yoke/app/index.cfm"
-    },
-    {
-        "nome": "MUDANÇA DE ENGENHARIA",
-        "categoria": "Engenharia",
-        "url": "https://apps.powerapps.com/play/e/default-16915bf5-86be-435a-848f-ce02c60879b3/a/3a7cab6f-43cc-43b3-9882-7901f562f87f?hidenavbar=true"
-    },
-    {
-        "nome": "ALTERAÇÕES APP",
-        "categoria": "Sistemas",
-        "url": "http://cf3.caoamontadora.com.br:8500/cf/auth/monitor/chamados_logistica2/catalogo.cfm"
-    },
-    {
-        "nome": "D12 FAST",
-        "categoria": "Monitoramento",
-        "url": "http://cf3.caoamontadora.com.br:8500/cf/auth/monitor/D12/index.cfm?produto=&arm=ALL&armdest=ALL&ender=&enderdest=&unitizador=CP2026SET-0096&datainicio=&limite=10&filtrado=1"
-    },
-    {
-        "nome": "FORMULARIO ENVIO",
-        "categoria": "Formulários",
-        "url": "https://app.produttivo.com.br/works"
-    }
+    {"nome":"Central Poka Yoke","categoria":"TODOS","url":"http://cf3.caoamontadora.com.br:8500/cf/auth/poka-yoke/app/index.cfm"},
+    {"nome":"Solicitação Peças","categoria":"TODOS","url":"http://172.16.33.177:8501/cf/auth/home/login/chamada_ativa/solicitacao1/index.cfm"},
+    {"nome":"BI Logística","categoria":"TODOS","url":"https://app.powerbi.com/view?r=eyJrIjoiYjJkMDhmZWItZWM0NC00MTMzLTkwZjAtNjdiMGNlMjRhOWU3IiwidCI6IjE2OTE1YmY1LTg2YmUtNDM1YS04NDhmLWNlMDJjNjA4NzliMyJ9"},
+    {"nome":"Usuário Poka Yoke","categoria":"PRÉDIO WH180","url":"http://172.16.33.177:8500/cf/auth/poka-yoke-180/index.cfm"},
+    {"nome":"Poka Yoke 01/11","categoria":"PRÉDIO WH01/WH10","url":"http://172.16.33.177:8500/cf/auth/poka-yoke/app/index.cfm"},
+    {"nome":"Etiquetas Sub","categoria":"PRÉDIO WH180","url":"http://cf3.caoamontadora.com.br:8501/cf/auth/home/login/70_cold3/"},
+    {"nome":"Banco de Dados","categoria":"TODOS","url":"http://cf3.caoamontadora.com.br:8500/cf/auth/home/login/101/index.cfm"},
+    {"nome":"Chamados","categoria":"TODOS","url":"https://start.caoatec.com.br/sp?id=index"},
+    {"nome":"CAOA Parts","categoria":"TODOS","url":"https://apps.powerapps.com/play/e/default-16915bf5-86be-435a-848f-ce02c60879b3/a/31215daf-6886-4a8c-a982-452eee6eb654"},
+    {"nome":"PBS","categoria":"TODOS","url":"http://cf3.caoamontadora.com.br:8500/cf/monitor/PBS/index.cfm?modo=hist"},
+    {"nome":"Veículo por Estação","categoria":"TODOS","url":"http://cf3.caoamontadora.com.br:8500/cf/monitor/PBS/pbs_estacao.cfm"},
+    {"nome":"Etiquetas Small","categoria":"PRÉDIO WH04","url":"http://cf3.caoamontadora.com.br:8500/cf/auth/home/login/etiqSmall/index.cfm"},
+    {"nome":"Painel Poka Yoke","categoria":"PRÉDIO WH01/WH10","url":"http://cf3.caoamontadora.com.br:8500/cf/auth/poka-yoke-180/login.cfm"},
+    {"nome":"Monitor WH01","categoria":"PRÉDIO WH01","url":"http://cf3.caoamontadora.com.br:8500/cf/auth/poka-yoke/validar.cfm"},
+    {"nome":"Transferência WH01","categoria":"PRÉDIO WH01","url":"http://172.16.33.177:8501/cf/auth/poka-yoke/app/index.cfm"},
+    {"nome":"Transferência WH180","categoria":"PRÉDIO WH180","url":"http://172.16.33.177:8500/cf/auth/poka-yoke/app/index.cfm"},
+    {"nome":"Mudança de Engenharia","categoria":"TODOS","url":"https://apps.powerapps.com/play/e/default-16915bf5-86be-435a-848f-ce02c60879b3/a/3a7cab6f-43cc-43b3-9882-7901f562f87f?hidenavbar=true"},
+    {"nome":"Alterações APP","categoria":"TODOS","url":"http://cf3.caoamontadora.com.br:8500/cf/auth/monitor/chamados_logistica2/catalogo.cfm"},
+    {"nome":"D12 FAST","categoria":"PRÉDIO WH01","url":"http://cf3.caoamontadora.com.br:8500/cf/auth/monitor/D12/index.cfm"},
+    {"nome":"Formulário Envio","categoria":"TODOS","url":"https://app.produttivo.com.br/works"}
 ]
 
 
@@ -252,12 +171,17 @@ with col_pesquisa:
     )
 
 with col_categoria:
-    categorias = ["Todas"] + sorted(
-        set(item["categoria"] for item in ferramentas)
-    )
+
+    categorias = [
+        "TODOS",
+        "PRÉDIO WH01",
+        "PRÉDIO WH04",
+        "PRÉDIO WH01/WH10",
+        "PRÉDIO WH180"
+    ]
 
     categoria_selecionada = st.selectbox(
-        "Filtrar por categoria",
+        "🏢 Selecione o prédio",
         categorias
     )
 
@@ -270,18 +194,16 @@ ferramentas_filtradas = []
 
 for ferramenta in ferramentas:
 
-    nome_bate = (
-        pesquisa.lower() in ferramenta["nome"].lower()
-    )
+    nome_bate = pesquisa.lower() in ferramenta["nome"].lower()
 
     categoria_bate = (
-        categoria_selecionada == "Todas"
+        categoria_selecionada == "TODOS"
         or ferramenta["categoria"] == categoria_selecionada
+        or ferramenta["categoria"] == "TODOS"
     )
 
     if nome_bate and categoria_bate:
         ferramentas_filtradas.append(ferramenta)
-
 
 # ==========================================
 # EXIBIÇÃO DOS CARTÕES
