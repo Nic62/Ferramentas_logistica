@@ -315,22 +315,7 @@ else:
     st.warning("Nenhuma ferramenta encontrada.")
 
 
-# ==========================================
-# PLANILHA UNIFICADA
-# ==========================================
+
 
 st.divider()
 
-st.subheader("Acesso à rede interna")
-
-st.markdown(
-    "**PLANILHA UNIFICADA**"
-)
-
-st.write(
-    "Localização: `\\\\srvfs3aps\\Pasta_Publica\\Segurança do Trabalho`"
-)
-
-st.caption(
-    "Este atalho é de rede interna e deve ser aberto pelo Explorador de Arquivos do Windows."
-)
