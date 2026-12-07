@@ -54,34 +54,38 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     border-radius: 14px !important;
 }
 
-/* NOMES DOS SISTEMAS */
+
+/* TÍTULOS DOS SISTEMAS - PRETO FORÇADO */
 div[data-testid="stVerticalBlockBorderWrapper"] h1,
 div[data-testid="stVerticalBlockBorderWrapper"] h2,
 div[data-testid="stVerticalBlockBorderWrapper"] h3,
 div[data-testid="stVerticalBlockBorderWrapper"] h4,
-div[data-testid="stVerticalBlockBorderWrapper"] p,
-div[data-testid="stVerticalBlockBorderWrapper"] span,
-div[data-testid="stVerticalBlockBorderWrapper"] label,
-div[data-testid="stVerticalBlockBorderWrapper"] [data-testid="stMarkdownContainer"] * {
-    color: #171717 !important;
+div[data-testid="stVerticalBlockBorderWrapper"] [data-testid="stMarkdownContainer"] p {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
     opacity: 1 !important;
-    font-weight: 700 !important;
+    font-weight: 900 !important;
+    text-shadow: none !important;
 }
 
 /* CATEGORIAS */
-div[data-testid="stCaptionContainer"] {
+div[data-testid="stCaptionContainer"] p {
     color: #333333 !important;
+    -webkit-text-fill-color: #333333 !important;
     opacity: 1 !important;
 }
 
 /* BOTÕES */
-div.stLinkButton > a {
+div.stLinkButton > a,
+div.stLinkButton > a p,
+div.stLinkButton > a span {
     background-color: #201B50 !important;
     color: #FFFFFF !important;
-    border-radius: 8px !important;
-    font-size: 14px !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    opacity: 1 !important;
     font-weight: 400 !important;
 }
+
 
 div.stLinkButton > a p,
 div.stLinkButton > a span {
