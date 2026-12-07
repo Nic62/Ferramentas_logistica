@@ -88,10 +88,8 @@ div.stLinkButton > a p {
 col1, col2, col3 = st.columns([1, 2, 1])
 
 with col2:
-    if CAMINHO_LOGO.exists():
-        st.image("Logotipo.webp", width=380)
-    else:
-        st.warning("Arquivo logo.png não encontrado.")
+    with col2:
+    st.image("Logotipo.webp", width=380)
 
 
 # ==========================================
