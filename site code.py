@@ -18,12 +18,14 @@ st.set_page_config(
 # ESTILO
 # ==========================================
 
-st.markdown(
+
+st.markdown("""
+<style>
 .stApp {
     background-color: #F4F6FA;
 }
 
-/* TÍTULOS PRINCIPAIS */
+/* TÍTULOS */
 .titulo {
     color: #111111 !important;
     font-size: 44px !important;
@@ -52,7 +54,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     border-radius: 14px !important;
 }
 
-/* FORÇA TODOS OS TEXTOS DOS CARTÕES A FICAREM ESCUROS */
+/* NOMES DOS SISTEMAS */
 div[data-testid="stVerticalBlockBorderWrapper"] h1,
 div[data-testid="stVerticalBlockBorderWrapper"] h2,
 div[data-testid="stVerticalBlockBorderWrapper"] h3,
@@ -72,7 +74,7 @@ div[data-testid="stCaptionContainer"] {
     opacity: 1 !important;
 }
 
-/* BOTÕES ROXOS */
+/* BOTÕES */
 div.stLinkButton > a {
     background-color: #201B50 !important;
     color: #FFFFFF !important;
@@ -87,7 +89,8 @@ div.stLinkButton > a span {
     opacity: 1 !important;
     font-weight: 400 !important;
 }
-)
+</style>
+""", unsafe_allow_html=True)
 
 
 # ==========================================
