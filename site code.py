@@ -18,18 +18,17 @@ st.set_page_config(
 # ESTILO
 # ==========================================
 
-st.markdown("""
-<style>
+st.markdown(
 .stApp {
     background-color: #F4F6FA;
 }
 
+/* TÍTULOS PRINCIPAIS */
 .titulo {
     color: #111111 !important;
     font-size: 44px !important;
     font-weight: 900 !important;
     text-align: center;
-    margin-bottom: 0;
 }
 
 .subtitulo {
@@ -37,48 +36,58 @@ st.markdown("""
     font-size: 34px !important;
     font-weight: 900 !important;
     text-align: center;
-    margin-top: 0;
 }
 
 .descricao {
-    color: #333333 !important;
+    color: #222222 !important;
     font-size: 17px !important;
     font-weight: 600 !important;
     text-align: center;
-    margin-bottom: 25px;
 }
 
+/* CARTÕES */
 div[data-testid="stVerticalBlockBorderWrapper"] {
-    background: #FFFFFF;
-    border-radius: 14px;
-    border: 1px solid #D1D5DB;
+    background-color: #FFFFFF !important;
+    border: 1px solid #B8BEC9 !important;
+    border-radius: 14px !important;
 }
 
-div[data-testid="stVerticalBlockBorderWrapper"] h3 {
-    color: #111111 !important;
-    font-weight: 800 !important;
+/* FORÇA TODOS OS TEXTOS DOS CARTÕES A FICAREM ESCUROS */
+div[data-testid="stVerticalBlockBorderWrapper"] h1,
+div[data-testid="stVerticalBlockBorderWrapper"] h2,
+div[data-testid="stVerticalBlockBorderWrapper"] h3,
+div[data-testid="stVerticalBlockBorderWrapper"] h4,
+div[data-testid="stVerticalBlockBorderWrapper"] p,
+div[data-testid="stVerticalBlockBorderWrapper"] span,
+div[data-testid="stVerticalBlockBorderWrapper"] label,
+div[data-testid="stVerticalBlockBorderWrapper"] [data-testid="stMarkdownContainer"] * {
+    color: #171717 !important;
+    opacity: 1 !important;
+    font-weight: 700 !important;
 }
 
-div[data-testid="stVerticalBlockBorderWrapper"] p {
-    color: #222222 !important;
-    font-size: 15px !important;
+/* CATEGORIAS */
+div[data-testid="stCaptionContainer"] {
+    color: #333333 !important;
+    opacity: 1 !important;
 }
 
+/* BOTÕES ROXOS */
 div.stLinkButton > a {
-    background-color: #201B50;
+    background-color: #201B50 !important;
     color: #FFFFFF !important;
-    border-radius: 8px;
+    border-radius: 8px !important;
     font-size: 14px !important;
     font-weight: 400 !important;
 }
 
-div.stLinkButton > a p {
+div.stLinkButton > a p,
+div.stLinkButton > a span {
     color: #FFFFFF !important;
-    font-size: 14px !important;
+    opacity: 1 !important;
     font-weight: 400 !important;
 }
-</style>
-""", unsafe_allow_html=True)
+)
 
 
 # ==========================================
