@@ -196,12 +196,38 @@ for ferramenta in ferramentas:
 
     nome_bate = pesquisa.lower() in ferramenta["nome"].lower()
 
-    categoria_bate = (
-        categoria_selecionada == "TODOS"
-        or ferramenta["categoria"] == categoria_selecionada
-        or ferramenta["categoria"] == "TODOS"
-    )
+mapa_predios = {
+    "TODOS": [
+        "TODOS",
+        "PRÉDIO WH01",
+        "PRÉDIO WH04",
+        "PRÉDIO WH01/WH10",
+        "PRÉDIO WH180"
+    ],
+    "PRÉDIO WH01": [
+        "TODOS",
+        "PRÉDIO WH01",
+        "PRÉDIO WH01/WH10"
+    ],
+    "PRÉDIO WH04": [
+        "TODOS",
+        "PRÉDIO WH04"
+    ],
+    "PRÉDIO WH01/WH10": [
+        "TODOS",
+        "PRÉDIO WH01/WH10"
+    ],
+    "PRÉDIO WH180": [
+        "TODOS",
+        "PRÉDIO WH180"
+    ]
+}
 
+ferramentas_filtradas = [
+    f for f in ferramentas
+    if pesquisa.lower() in f["nome"].lower()
+    and f["categoria"] in mapa_predios[categoria_selecionada]
+]
     if nome_bate and categoria_bate:
         ferramentas_filtradas.append(ferramenta)
 
