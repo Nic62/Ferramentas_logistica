@@ -464,22 +464,26 @@ mapa_predios = {
 # FILTRAGEM
 # ==========================================
 
-texto_pesquisa = pesquisa.strip().casefold()
+if categoria_selecionada == "TODOS":
 
-categorias_permitidas = mapa_predios.get(
-    categoria_selecionada,
-    ["TODOS"]
-)
+    ferramentas_filtradas = [
+        f for f in ferramentas
+        if pesquisa.lower() in f["nome"].lower()
+    ]
 
-ferramentas_filtradas = [
-    ferramenta
-    for ferramenta in ferramentas
-    if texto_pesquisa in ferramenta["nome"].casefold()
-    and ferramenta["categoria"] in categorias_permitidas
-]
+else:
+
+    ferramentas_filtradas = [
+        f for f in ferramentas
+        if pesquisa.lower() in f["nome"].lower()
+        and (
+            f["categoria"] == categoria_selecionada
+            or f["categoria"] == "TODOS"
+        )
+    ]
 
 ferramentas_filtradas.sort(
-    key=lambda ferramenta: ferramenta["nome"].casefold()
+    key=lambda x: x["nome"].lower()
 )
 
 
