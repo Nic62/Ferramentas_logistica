@@ -1,0 +1,21 @@
+"Cental poka yoke "      http://cf3.caoamontadora.com.br:8500/cf/auth/poka-yoke/app/index.cfm
+"Solicitação Peças"      http://172.16.33.177:8501/cf/auth/home/login/chamada_ativa/solicitacao1/index.cfm
+"BI logistica"           https://app.powerbi.com/view?r=eyJrIjoiYjJkMDhmZWItZWM0NC00MTMzLTkwZjAtNjdiMGNlMjRhOWU3IiwidCI6IjE2OTE1YmY1LTg2YmUtNDM1YS04NDhmLWNlMDJjNjA4NzliMyJ9
+"Usuário poka yoke"      http://172.16.33.177:8500/cf/auth/poka-yoke-180/index.cfm        
+"Poka yoke 01/11 "       http://172.16.33.177:8500/cf/auth/poka-yoke/app/index.cfm        
+ "Etiquetas sub"         http://cf3.caoamontadora.com.br:8501/cf/auth/home/login/70_cold3/
+"Banco de dados"         http://cf3.caoamontadora.com.br:8500/cf/auth/home/login/101/index.cfm
+"Chamados"               https://start.caoatec.com.br/sp?id=index
+"Caoa Parts"             https://apps.powerapps.com/play/e/default-16915bf5-86be-435a-848f-ce02c60879b3/a/31215daf-6886-4a8c-a982-452eee6eb654?tenantId=16915bf5-86be-435a-848f-ce02c60879b3&hint=a4d1ce1e-b5c6-4613-8171-b1b5f0f11b1b&sourcetime=1778683915668&source=portal#16915bf5-86be-435a-848f-ce02c60879b3&hint=8eced03f-609d-4aa1-bd67-b5f23a2455a3&sourcetime=1699281894138
+"PBS"                    http://cf3.caoamontadora.com.br:8500/cf/monitor/PBS/index.cfm?modo=hist
+"veiculo por estação     http://cf3.caoamontadora.com.br:8500/cf/monitor/PBS/pbs_estacao.cfm
+"Etiquetas Small"        http://cf3.caoamontadora.com.br:8500/cf/auth/home/login/etiqSmall/index.cfm
+"PAINEL POKA YOKE "      http://cf3.caoamontadora.com.br:8500/cf/auth/poka-yoke-180/login.cfm
+"MONITOR WHO1"           http://cf3.caoamontadora.com.br:8500/cf/auth/poka-yoke/validar.cfm?user=nicollas.morais&senha=0122655
+"TRANSFERENCIA WHO1"     http://172.16.33.177:8501/cf/auth/poka-yoke/app/index.cfm
+"TRANSFERENCIA WH180"    http://172.16.33.177:8500/cf/auth/poka-yoke/app/index.cfm
+"MUDANÇA DE ENGENHARIA"  https://apps.powerapps.com/play/e/default-16915bf5-86be-435a-848f-ce02c60879b3/a/3a7cab6f-43cc-43b3-9882-7901f562f87f?hidenavbar=true 
+"PLANILHA UNIFICADA"     search-ms:displayname=Resultados%20da%20Pesquisa%20em%20%5C%5Csrvfs3aps%5CPasta_Publica&crumb=location:%5C%5Csrvfs3aps%5CPasta_Publica\Segurança do Trabalho
+"ALTERAÇÕES APP"         http://cf3.caoamontadora.com.br:8500/cf/auth/monitor/chamados_logistica2/catalogo.cfm
+"D12 FAST"               http://cf3.caoamontadora.com.br:8500/cf/auth/monitor/D12/index.cfm?produto=&arm=ALL&armdest=ALL&ender=&enderdest=&unitizador=CP2026SET-0096&datainicio=&limite=10&filtrado=1
+"FORMULARIO ENVIO"       https://app.produttivo.com.br/works        
